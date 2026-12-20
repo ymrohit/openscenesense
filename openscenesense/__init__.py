@@ -40,7 +40,7 @@ from .openrouter_analyzer import OpenRouterAnalyzer
 from .progress import ProgressEvent
 from .transcriber import AudioTranscriber, NoAudioTranscriber, OpenAITranscriber
 
-__version__ = "1.2.0"
+__version__ = "1.2.0.post1"
 
 __all__ = [
     "ANALYSIS_RESULT_SCHEMA",

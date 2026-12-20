@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "openscenesense"
-version = "1.2.0"
+version = "1.2.0.post1"
 authors = [
     { name = "Rohit Yelukati Mahendra", email = "mahendrarohittigon@gmail.com" },
 ]
@@ -69,7 +69,8 @@ line-length = 100
 select = ["E", "F", "I", "UP", "B"]
 
 [project.urls]
-Homepage = "https://github.com/ymrohit/openscenesense"
+Homepage = "https://ymrohit.com/work/openscenesense/"
+Author = "https://ymrohit.com/"
 Documentation = "https://github.com/ymrohit/openscenesense/tree/master/Docs"
 Changelog = "https://github.com/ymrohit/openscenesense/blob/master/CHANGELOG.md"
 Repository = "https://github.com/ymrohit/openscenesense.git"

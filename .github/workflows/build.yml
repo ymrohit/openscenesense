@@ -30,7 +30,7 @@ jobs:
           .wheel-smoke/bin/python -m pip install dist/*.whl
       - name: Smoke-test installed package
         run: |
-          .wheel-smoke/bin/python -c 'import openscenesense; assert openscenesense.__version__ == "1.2.0"'
+          .wheel-smoke/bin/python -c 'from importlib.metadata import version; import openscenesense; assert openscenesense.__version__ == version("openscenesense")'
           .wheel-smoke/bin/openscenesense schema > /dev/null
           .wheel-smoke/bin/python -m pip check
       - uses: actions/upload-artifact@v7

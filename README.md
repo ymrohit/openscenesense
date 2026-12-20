@@ -4,6 +4,8 @@ Turn video into structured, timestamped scene intelligence without installing a 
 
 OpenSceneSense samples the most useful frames, transcribes optional audio, analyzes visual content with OpenAI or OpenRouter, and returns summaries, events, metadata, timing, and usage information. It is designed for applications, batch pipelines, dataset tooling, and anything that needs a dependable JSON result rather than a demo-only paragraph.
 
+[Rohit Yelukati Mahendra](https://ymrohit.com/) created OpenSceneSense. His [video analysis case study](https://ymrohit.com/work/openscenesense/) explains how the library selects frames within a fixed budget and where it can miss brief events.
+
 > Looking for private, local inference? Use [OpenSceneSense Ollama](https://github.com/ymrohit/openscenesense-ollama). The two packages share the v1.2 result contract but intentionally do not share a dependency graph.
 
 ## Why v1.2

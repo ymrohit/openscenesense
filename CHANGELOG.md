@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2.0.post1 - 2026-12-20
+
+- Added the author's portfolio and the video analysis case study to the README and package links.
+- Video processing, dependencies and the result schema are unchanged from 1.2.0.
+
 ## 1.2.0 - 2026-08-24
 
 ### Added
